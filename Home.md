@@ -1,3 +1,7 @@
+Contribution:
+Nikhitha: Functionality of CRUD operations, Video
+Dileep: Documentation and Code
+
 ASSIGNMENT 6
 CRUD API USING YARGS
 
